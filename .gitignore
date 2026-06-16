@@ -1,0 +1,22 @@
+# Environments
+.venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*.csv
+data/processed/*.parquet
+data/processed/*.csv
+
+# System
+.DS_Store
+
+# Temporary scripts
+clean_notebooks.py

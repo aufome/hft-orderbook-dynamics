@@ -1,0 +1,14 @@
+[project]
+name = "hft-orderbook-dynamics"
+version = "0.1.0"
+description = "High-Frequency Limit Order Book Microstructure Analysis and Alpha Signal Generation"
+readme = "README.md"
+requires-python = ">=3.11.8"
+dependencies = [
+    "matplotlib>=3.10.9",
+    "pandas>=3.0.3",
+    "pyarrow>=24.0.0",
+    "scikit-learn>=1.8.0",
+    "xgboost>=2.0.0",
+    "notebook>=7.0.0",
+]
